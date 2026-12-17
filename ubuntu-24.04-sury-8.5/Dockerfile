@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2018-2026 Ralf Geschke
 
-FROM ubuntu:noble-20261110
+FROM ubuntu:noble-20261214
 
 LABEL org.opencontainers.image.authors="Ralf Geschke <ralf@kuerbis.org>"
 LABEL org.opencontainers.image.licenses="MIT"
 
 LABEL maintainer="Ralf Geschke <ralf@kuerbis.org>"
-LABEL last_changed="2026-11-19"
+LABEL last_changed="2026-12-17"
 
 # Install PHP 8.5 with some libraries from sury PPA
 RUN export DEBIAN_FRONTEND=noninteractive  \
