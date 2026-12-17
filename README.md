@@ -19,6 +19,7 @@ This repository provides up-to-date PHP packages for Ubuntu LTS releases, includ
 
 ### Ubuntu 26.04 LTS based images (deb.sury.org packages)
 
+* `8.6-fpm-ubuntu26.04-sury-n`
 * `8.5-fpm-ubuntu26.04-sury-n`
 * `8.4-fpm-ubuntu26.04-sury-n`
 
