@@ -61,6 +61,9 @@ jobs:
           - directory: ./ubuntu-26.04-sury-8.5/
             tagging: 8.5-fpm-ubuntu26.04-sury
             setlatest: false
+          - directory: ./ubuntu-26.04-sury-8.6/
+            tagging: 8.6-fpm-ubuntu26.04-sury
+            setlatest: false
     permissions:
       contents: read
       packages: write
